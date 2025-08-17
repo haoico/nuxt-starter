@@ -1,5 +1,7 @@
 # Nuxt 3 Starter Template
 
+OG-Creator[https://github.com/ayaremin/modern-nuxt-starter]
+
 A modern, production-ready Nuxt 3 starter template with TypeScript, Tailwind CSS, Pinia state management, Firebase authentication, and best practices built-in.
 
 ## ✨ Features

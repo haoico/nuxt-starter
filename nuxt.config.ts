@@ -1,30 +1,32 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  devtools: { enabled: true },
+  devtools: { enabled: false },
   modules: ['@nuxtjs/tailwindcss', '@pinia/nuxt'],
   
-  runtimeConfig: {
-    // Server-side environment variables
-    nodeEnv: process.env.NODE_ENV || 'development',
+  // runtimeConfig: {
+  //   // Server-side environment variables
+  //   nodeEnv: process.env.NODE_ENV || 'development',
     
-    // Firebase server-side configuration (optional)
-    firebaseProjectId: process.env.FIREBASE_PROJECT_ID,
-    firebaseClientEmail: process.env.FIREBASE_CLIENT_EMAIL,
-    firebasePrivateKey: process.env.FIREBASE_PRIVATE_KEY,
-    firebaseStorageBucket: process.env.FIREBASE_STORAGE_BUCKET,
+  //   // Firebase server-side configuration (optional)
+  //   firebaseProjectId: process.env.FIREBASE_PROJECT_ID,
+  //   firebaseClientEmail: process.env.FIREBASE_CLIENT_EMAIL,
+  //   firebasePrivateKey: process.env.FIREBASE_PRIVATE_KEY,
+  //   firebaseStorageBucket: process.env.FIREBASE_STORAGE_BUCKET,
     
-    // Public variables that will be exposed to the client
-    public: {
-      // Firebase public configuration (optional)
-      firebaseApiKey: process.env.NUXT_PUBLIC_FIREBASE_API_KEY,
-      firebaseAuthDomain: process.env.NUXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
-      firebaseProjectId: process.env.NUXT_PUBLIC_FIREBASE_PROJECT_ID,
-      firebaseStorageBucket: process.env.NUXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
-      firebaseMessagingSenderId: process.env.NUXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
-      firebaseAppId: process.env.NUXT_PUBLIC_FIREBASE_APP_ID,
-      appUrl: process.env.APP_URL || 'http://localhost:3000'
-    }
-  },
+  //   // Public variables that will be exposed to the client
+  //   public: {
+  //     // Firebase public configuration (optional)
+  //     firebaseApiKey: process.env.NUXT_PUBLIC_FIREBASE_API_KEY,
+  //     firebaseAuthDomain: process.env.NUXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  //     firebaseProjectId: process.env.NUXT_PUBLIC_FIREBASE_PROJECT_ID,
+  //     firebaseStorageBucket: process.env.NUXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  //     firebaseMessagingSenderId: process.env.NUXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  //     firebaseAppId: process.env.NUXT_PUBLIC_FIREBASE_APP_ID,
+  //     appUrl: process.env.APP_URL || 'http://localhost:3000'
+  //   },
+
+  //   devtools: { enabled: false }
+  // },
 
   // Build configuration
   build: {

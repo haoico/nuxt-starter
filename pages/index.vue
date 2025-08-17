@@ -13,8 +13,7 @@
           <!-- Dark mode toggle -->
           <button
             @click="toggleDarkMode"
-            class="p-2 rounded-md text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
-          >
+            class="p-2 rounded-md text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
             <SunIcon v-if="isDark" class="h-5 w-5" />
             <MoonIcon v-else class="h-5 w-5" />
           </button>
@@ -40,16 +39,12 @@
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <button 
             @click="handleGetStarted"
-            class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors"
-          >
+            class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors">
             Get Started
           </button>
-          <button 
-            @click="scrollToFeatures"
-            class="px-8 py-3 border border-gray-300 dark:border-gray-600 hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium rounded-lg transition-colors"
-          >
-            Learn More
-          </button>
+          <NuxtLink to="/secondPage" class="px-8 py-3 border border-gray-300 dark:border-gray-600 hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium rounded-lg transition-colors">
+            FirstPage
+          </NuxtLink>
         </div>
       </div>
 
@@ -133,8 +128,7 @@
         </p>
         <button 
           @click="handleGetStarted"
-          class="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-medium rounded-lg transition-all transform hover:scale-105"
-        >
+          class="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-medium rounded-lg transition-all transform hover:scale-105">
           Start Building
         </button>
       </div>
@@ -182,9 +176,5 @@ const { isDark, toggleDarkMode } = useDarkMode()
 const handleGetStarted = () => {
   console.log('Get started clicked')
   // Add your custom logic here
-}
-
-const scrollToFeatures = () => {
-  document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })
 }
 </script>
